@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects & Impact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    /* --- Section Styles --- */
+    .section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* --- Header Styles --- */
+    .section-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-header h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #0072ff, #00c6ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    /* --- Projects Cards --- */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .project-card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project-content {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .project-content h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      color: #0072ff;
+    }
+
+    .project-content p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 15px;
+      line-height: 1.5;
+    }
+
+    .project-content a {
+      display: inline-block;
+      padding: 10px 20px;
+      background: linear-gradient(90deg, #0072ff, #00c6ff);
+      color: #fff;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .project-content a:hover {
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+    }
+
+    /* --- Impact Section --- */
+    .impact {
+      background: linear-gradient(120deg, #e0f7fa, #f1f8ff);
+      padding: 60px 20px;
+      border-radius: 20px;
+      margin-top: 80px;
+    }
+
+    .impact-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .impact-header h2 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #ff416c, #ff4b2b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    .impact-header p {
+      color: #555;
+    }
+
+    .impact-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .impact-card {
+      flex: 1 1 200px;
+      background: #0072ff;
+      color: #fff;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .impact-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .impact-card h3 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .impact-card p {
+      font-size: 1rem;
+    }
+
+    /* --- Responsive --- */
+    @media(max-width: 768px){
+      .projects {
+        grid-template-columns: 1fr;
+      }
+
+      .impact-cards {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Projects Section -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Our Projects</h2>
+      <p>Making a difference through our initiatives</p>
+    </div>
+
+    <div class="projects">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x180" alt="Project 1">
+        <div class="project-content">
+          <h3>Project Title 1</h3>
+          <p>A brief description of the project, its mission, and its impact.</p>
+          <a href="#">Learn More</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x180" alt="Project 2">
+        <div class="project-content">
+          <h3>Project Title 2</h3>
+          <p>A brief description of the project, its mission, and its impact.</p>
+          <a href="#">Learn More</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x180" alt="Project 3">
+        <div class="project-content">
+          <h3>Project Title 3</h3>
+          <p>A brief description of the project, its mission, and its impact.</p>
+          <a href="#">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Section -->
+  <section class="impact">
+    <div class="impact-header">
+      <h2>Our Impact</h2>
+      <p>See how we are changing lives with your support</p>
+    </div>
+
+    <div class="impact-cards">
+      <div class="impact-card">
+        <h3>500+</h3>
+        <p>People Helped</p>
+      </div>
+      <div class="impact-card">
+        <h3>300+</h3>
+        <p>Volunteers Engaged</p>
+      </div>
+      <div class="impact-card">
+        <h3>$50,000+</h3>
+        <p>Funds Raised</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
